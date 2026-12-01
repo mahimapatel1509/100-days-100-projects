@@ -8,7 +8,7 @@ function App() {
 
   return (
     <>
-    <div className='bg-black  border  text-white p-5'>
+    <div className='bg-black    text-white p-5'>
   <TaskForm/>
 
     </div>
